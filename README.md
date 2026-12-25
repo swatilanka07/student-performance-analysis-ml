@@ -2,9 +2,22 @@
 
 An exploratory data analysis and machine learning project that predicts at-risk students (`G3 < 10`) using classification models and segments students using K-Means clustering.
 
+## Project Structure
+
+```text
+student-performance-analysis-ml/
+├── data/
+│   └── student-mat.xlsx
+├── notebooks/
+│   └── student_performance_analysis.ipynb
+├── src/
+│   └── student_performance_analysis.py
+└── README.md
+```
+
 ## Dataset
 
-- **File:** `student-mat.xlsx` (395 rows × 33 columns, 0 missing values, 0 duplicates)
+- **File:** `data/student-mat.xlsx` (395 rows × 33 columns, 0 missing values, 0 duplicates)
 - **Target Variable:** `Performance_Status`
   - `0` (Not At Risk, `G3 >= 10`): 265 students
   - `1` (At Risk, `G3 < 10`): 130 students
@@ -29,8 +42,9 @@ An exploratory data analysis and machine learning project that predicts at-risk 
 
 ## Files
 
-- `student_performance_analysis.ipynb` — Full EDA, classification, evaluation, and K-Means clustering notebook.
-- `student-mat.xlsx` — Dataset used for the project.
+- `notebooks/student_performance_analysis.ipynb` — Full EDA, classification, evaluation, and K-Means clustering notebook.
+- `src/student_performance_analysis.py` — Python script version of the analysis and ML pipeline.
+- `data/student-mat.xlsx` — Dataset used for the project.
 
 ## Running Locally
 
@@ -39,5 +53,5 @@ Requires `numpy`, `pandas`, `matplotlib`, `seaborn`, and `scikit-learn` (plus `o
 Note: Cell 2 currently points to a local Windows CSV path (`student-mat.csv`). Update it to load the included Excel file:
 
 ```python
-df = pd.read_excel("student-mat.xlsx", sheet_name="student-mat")
+df = pd.read_excel("data/student-mat.xlsx", sheet_name="student-mat")
 ```
