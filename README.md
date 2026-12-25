@@ -2,19 +2,6 @@
 
 An exploratory data analysis and machine learning project that predicts at-risk students (`G3 < 10`) using classification models and segments students using K-Means clustering.
 
-## Project Structure
-
-```text
-student-performance-analysis-ml/
-├── data/
-│   └── student-mat.xlsx
-├── notebooks/
-│   └── student_performance_analysis.ipynb
-├── src/
-│   └── student_performance_analysis.py
-└── README.md
-```
-
 ## Dataset
 
 - **File:** `data/student-mat.xlsx` (395 rows × 33 columns, 0 missing values, 0 duplicates)
